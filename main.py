@@ -13,11 +13,11 @@ IVA = 21
 LIMITE_MINUTOS_LARGA = 240
 MINUTOS_POR_HORA = 60
 
-#DATOS 2
+
 gramos = int(input("Gramos de filamento: "))
 minutos_totales = int(input("Minutos de impresion: "))
 
-#DATOS 3
+
 horas = minutos_totales // MINUTOS_POR_HORA
 minutos = minutos_totales % MINUTOS_POR_HORA
 
